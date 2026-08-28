@@ -1,0 +1,344 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Ananya Menon",
+      "specialization": "Veterinary Surgeon",
+      "experience": 9,
+      "qualification": "BVSc & AH, MVSc",
+      "rating": 4.9,
+      "reviewCount": 128,
+      "description": "Dr. Ananya specializes in preventive care, soft tissue surgery and compassionate treatment for dogs and cats.",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+      "availableDays": ["Monday", "Tuesday", "Thursday", "Saturday"],
+      "consultationFee": 700
+    },
+    {
+      "id": "2",
+      "name": "Dr. Arjun Nair",
+      "specialization": "Pet Dermatologist",
+      "experience": 7,
+      "qualification": "BVSc & AH, PG Diploma in Veterinary Dermatology",
+      "rating": 4.8,
+      "reviewCount": 96,
+      "description": "Dr. Arjun focuses on allergies, skin conditions, infections and long-term dermatological care for companion animals.",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80",
+      "availableDays": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "consultationFee": 650
+    },
+    {
+      "id": "3",
+      "name": "Dr. Meera Thomas",
+      "specialization": "Veterinary Dentist",
+      "experience": 8,
+      "qualification": "BVSc & AH, Certified Veterinary Dental Practitioner",
+      "rating": 4.9,
+      "reviewCount": 84,
+      "description": "Dr. Meera provides preventive and restorative dental care designed to keep pets comfortable and healthy.",
+      "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80",
+      "availableDays": ["Tuesday", "Wednesday", "Friday"],
+      "consultationFee": 750
+    },
+    {
+      "id": "4",
+      "name": "Dr. Rohan Varma",
+      "specialization": "Emergency Veterinarian",
+      "experience": 11,
+      "qualification": "BVSc & AH, MVSc in Veterinary Emergency Medicine",
+      "rating": 4.8,
+      "reviewCount": 143,
+      "description": "Dr. Rohan handles urgent cases with a calm approach and specializes in rapid assessment and emergency treatment.",
+      "image": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?auto=format&fit=crop&w=600&q=80",
+      "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "consultationFee": 900
+    },
+    {
+      "id": "5",
+      "name": "Dr. Kavya Iyer",
+      "specialization": "Animal Nutritionist",
+      "experience": 6,
+      "qualification": "BVSc & AH, MSc Animal Nutrition",
+      "rating": 4.7,
+      "reviewCount": 71,
+      "description": "Dr. Kavya creates practical nutrition plans for pets based on age, breed, lifestyle and individual health needs.",
+      "image": "https://images.unsplash.com/photo-1599443015574-b7c1c5b1a9a0?auto=format&fit=crop&w=600&q=80",
+      "availableDays": ["Tuesday", "Thursday", "Saturday"],
+      "consultationFee": 600
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "General Checkup",
+      "category": "General Care",
+      "price": 500,
+      "duration": "30 min",
+      "rating": 4.9,
+      "description": "A complete wellness examination covering your pet's general health, weight, vital signs and preventive care needs.",
+      "image": "https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Vaccination",
+      "category": "Vaccination",
+      "price": 650,
+      "duration": "20 min",
+      "rating": 4.8,
+      "description": "Essential vaccinations and booster care to help protect your pet from common preventable diseases.",
+      "image": "https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "3",
+      "name": "Pet Grooming",
+      "category": "Grooming",
+      "price": 900,
+      "duration": "60 min",
+      "rating": 4.7,
+      "description": "A gentle grooming session including bathing, brushing, nail care and coat maintenance.",
+      "image": "https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "4",
+      "name": "Dental Care",
+      "category": "Dental",
+      "price": 800,
+      "duration": "45 min",
+      "rating": 4.9,
+      "description": "Professional dental examination and cleaning to support healthy teeth, gums and fresh breath.",
+      "image": "https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "5",
+      "name": "Pet Surgery",
+      "category": "Surgery",
+      "price": 3500,
+      "duration": "120 min",
+      "rating": 4.8,
+      "description": "Carefully planned veterinary surgical procedures with professional monitoring before and after treatment.",
+      "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "6",
+      "name": "Emergency Care",
+      "category": "Emergency",
+      "price": 1200,
+      "duration": "45 min",
+      "rating": 4.9,
+      "description": "Prompt veterinary attention for injuries, sudden illness and other urgent pet-care situations.",
+      "image": "https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "7",
+      "name": "Nutrition Consultation",
+      "category": "Nutrition",
+      "price": 600,
+      "duration": "40 min",
+      "rating": 4.8,
+      "description": "Personalized nutrition guidance based on your pet's age, breed, activity level and health goals.",
+      "image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "8",
+      "name": "Skin Treatment",
+      "category": "General Care",
+      "price": 750,
+      "duration": "45 min",
+      "rating": 4.8,
+      "description": "Assessment and treatment planning for allergies, irritation, infections and other common skin concerns.",
+      "image": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "9",
+      "name": "Deworming",
+      "category": "General Care",
+      "price": 350,
+      "duration": "15 min",
+      "rating": 4.7,
+      "description": "Routine deworming support to help maintain your pet's digestive health and overall wellbeing.",
+      "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "10",
+      "name": "Health Screening",
+      "category": "General Care",
+      "price": 1100,
+      "duration": "60 min",
+      "rating": 4.9,
+      "description": "A broader health assessment with essential checks to identify potential concerns at an early stage.",
+      "image": "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "General Care"
+    },
+    {
+      "id": "2",
+      "name": "Vaccination"
+    },
+    {
+      "id": "3",
+      "name": "Grooming"
+    },
+    {
+      "id": "4",
+      "name": "Dental"
+    },
+    {
+      "id": "5",
+      "name": "Surgery"
+    },
+    {
+      "id": "6",
+      "name": "Emergency"
+    },
+    {
+      "id": "7",
+      "name": "Nutrition"
+    }
+  ],
+  "pets": [
+    {
+      "id": "1",
+      "name": "Milo",
+      "type": "Dog",
+      "breed": "Golden Retriever",
+      "age": 3,
+      "gender": "Male",
+      "weight": 24,
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80",
+      "ownerName": "Rahul"
+    },
+    {
+      "id": "2",
+      "name": "Luna",
+      "type": "Cat",
+      "breed": "Persian",
+      "age": 2,
+      "gender": "Female",
+      "weight": 4.5,
+      "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=600&q=80",
+      "ownerName": "Rahul"
+    },
+    {
+      "id": "3",
+      "name": "Oreo",
+      "type": "Rabbit",
+      "breed": "Holland Lop",
+      "age": 1,
+      "gender": "Male",
+      "weight": 1.8,
+      "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=600&q=80",
+      "ownerName": "Rahul"
+    },
+    {
+      "id": "4",
+      "name": "Kiwi",
+      "type": "Bird",
+      "breed": "Cockatiel",
+      "age": 2,
+      "gender": "Female",
+      "weight": 0.09,
+      "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=600&q=80",
+      "ownerName": "Rahul"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "petId": "1",
+      "petName": "Milo",
+      "doctorId": "1",
+      "doctorName": "Dr. Ananya Menon",
+      "serviceId": "1",
+      "serviceName": "General Checkup",
+      "date": "2026-09-03",
+      "time": "10:30 AM",
+      "reason": "Routine wellness checkup",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "consultationFee": 700,
+      "createdAt": "2026-08-25T09:30:00"
+    },
+    {
+      "id": "2",
+      "petId": "2",
+      "petName": "Luna",
+      "doctorId": "2",
+      "doctorName": "Dr. Arjun Nair",
+      "serviceId": "8",
+      "serviceName": "Skin Treatment",
+      "date": "2026-08-30",
+      "time": "03:00 PM",
+      "reason": "Recurring skin irritation",
+      "status": "Pending",
+      "paymentStatus": "Pending",
+      "consultationFee": 650,
+      "createdAt": "2026-08-27T14:20:00"
+    },
+    {
+      "id": "3",
+      "petId": "1",
+      "petName": "Milo",
+      "doctorId": "3",
+      "doctorName": "Dr. Meera Thomas",
+      "serviceId": "4",
+      "serviceName": "Dental Care",
+      "date": "2026-08-18",
+      "time": "11:00 AM",
+      "reason": "Dental cleaning",
+      "status": "Completed",
+      "paymentStatus": "Paid",
+      "consultationFee": 750,
+      "createdAt": "2026-08-12T10:15:00"
+    },
+    {
+      "id": "4",
+      "petId": "3",
+      "petName": "Oreo",
+      "doctorId": "5",
+      "doctorName": "Dr. Kavya Iyer",
+      "serviceId": "7",
+      "serviceName": "Nutrition Consultation",
+      "date": "2026-08-10",
+      "time": "04:30 PM",
+      "reason": "Diet planning",
+      "status": "Completed",
+      "paymentStatus": "Paid",
+      "consultationFee": 600,
+      "createdAt": "2026-08-05T16:00:00"
+    },
+    {
+      "id": "5",
+      "petId": "2",
+      "petName": "Luna",
+      "doctorId": "1",
+      "doctorName": "Dr. Ananya Menon",
+      "serviceId": "2",
+      "serviceName": "Vaccination",
+      "date": "2026-08-05",
+      "time": "09:30 AM",
+      "reason": "Annual vaccination",
+      "status": "Cancelled",
+      "paymentStatus": "Refunded",
+      "consultationFee": 700,
+      "createdAt": "2026-07-28T11:45:00"
+    }
+  ],
+  "favorites": [],
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahul",
+      "email": "rahul@petcare.com",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "name": "PetCare Admin",
+      "email": "admin@petcare.com",
+      "role": "admin"
+    }
+  ]
+}

@@ -1,0 +1,2850 @@
+/* base */
+:root {
+  --petcare-teal: #16423C;
+  --petcare-sage: #6A9C89;
+  --petcare-ivory: #FFF9F0;
+  --petcare-mint: #E5F2EC;
+  --petcare-coral: #E89B7B;
+  --petcare-gold: #E9C46A;
+  --petcare-text: #283330;
+  --petcare-white: #FFFFFF;
+  --petcare-border: #DDE6E0;
+  --petcare-muted: #718079;
+  --petcare-shadow: 0 12px 35px rgba(22, 66, 60, 0.08);
+  --petcare-shadow-hover: 0 18px 45px rgba(22, 66, 60, 0.13)
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  margin: 0;
+  background: var(--petcare-ivory);
+  color: var(--petcare-text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden
+}
+
+a {
+  color: inherit;
+  text-decoration: none
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: 'DM Sans', sans-serif
+}
+
+button {
+  cursor: pointer
+}
+
+img {
+  max-width: 100%;
+  display: block
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  line-height: 1.15
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem)
+}
+
+h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem)
+}
+
+p {
+  color: var(--petcare-muted)
+}
+
+.container {
+  position: relative
+}
+
+.page-section {
+  padding: 90px 0
+}
+
+.section-title {
+  max-width: 720px;
+  margin-bottom: 50px
+}
+
+.section-title.text-center {
+  margin-bottom: 55px
+}
+
+.section-title h1,
+.section-title h2 {
+  margin: 14px 0 16px
+}
+
+.section-title p {
+  max-width: 650px;
+  margin-bottom: 0;
+  font-size: 1.05rem
+}
+
+.petcare-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em
+}
+
+.petcare-btn,
+.petcare-btn-outline,
+.petcare-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 11px 20px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: 0.25s ease
+}
+
+.petcare-btn {
+  background: var(--petcare-teal);
+  color: var(--petcare-white)
+}
+
+.petcare-btn:hover {
+  background: var(--petcare-sage);
+  color: var(--petcare-white);
+  transform: translateY(-2px)
+}
+
+.petcare-btn-outline {
+  border-color: var(--petcare-teal);
+  background: transparent;
+  color: var(--petcare-teal)
+}
+
+.petcare-btn-outline:hover {
+  background: var(--petcare-teal);
+  color: var(--petcare-white);
+  transform: translateY(-2px)
+}
+
+/* header */
+.petcare-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 249, 240, 0.96);
+  border-bottom: 1px solid rgba(22, 66, 60, 0.08);
+  backdrop-filter: blur(12px)
+}
+
+.petcare-header .navbar {
+  min-height: 78px;
+  padding: 12px 0
+}
+
+.petcare-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.65rem;
+  font-weight: 700
+}
+
+.petcare-logo svg {
+  font-size: 1.35rem;
+  color: var(--petcare-coral)
+}
+
+.petcare-header .navbar-nav {
+  gap: 5px
+}
+
+.petcare-header .nav-link {
+  position: relative;
+  padding: 9px 13px !important;
+  color: var(--petcare-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.25s ease
+}
+
+.petcare-header .nav-link:hover {
+  color: var(--petcare-teal)
+}
+
+.petcare-header .nav-link::after {
+  content: '';
+  position: absolute;
+  right: 13px;
+  bottom: 3px;
+  left: 13px;
+  height: 2px;
+  background: var(--petcare-coral);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: 0.25s ease
+}
+
+.petcare-header .nav-link:hover::after {
+  transform: scaleX(1)
+}
+
+.petcare-header .nav-link svg {
+  margin-right: 5px
+}
+
+.petcare-header .navbar-toggler {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 11px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 9px;
+  color: var(--petcare-teal);
+  background: var(--petcare-white);
+  box-shadow: none
+}
+
+.petcare-header .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(106, 156, 137, 0.2)
+}
+
+.petcare-book-btn {
+  background: var(--petcare-coral);
+  color: var(--petcare-white)
+}
+
+.petcare-book-btn:hover {
+  background: var(--petcare-teal);
+  color: var(--petcare-white);
+  transform: translateY(-2px)
+}
+
+/* home */
+.home-hero {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+  background: var(--petcare-mint);
+  overflow: hidden
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  top: -180px;
+  right: -150px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(232, 155, 123, 0.2)
+}
+
+.home-hero h1 {
+  max-width: 650px;
+  margin: 17px 0 22px;
+  color: var(--petcare-teal)
+}
+
+.home-hero p {
+  max-width: 580px;
+  margin-bottom: 30px;
+  font-size: 1.08rem
+}
+
+.home-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px
+}
+
+.home-hero-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 34px
+}
+
+.home-hero-info div {
+  display: flex;
+  flex-direction: column
+}
+
+.home-hero-info strong {
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.65rem
+}
+
+.home-hero-info span {
+  color: var(--petcare-muted);
+  font-size: 0.82rem
+}
+
+.home-hero-image {
+  position: relative;
+  max-width: 570px;
+  margin: 0 auto
+}
+
+.home-hero-image img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  border-radius: 34px 34px 120px 34px;
+  box-shadow: var(--petcare-shadow-hover)
+}
+
+.hero-floating-card {
+  position: absolute;
+  right: -20px;
+  bottom: 35px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  max-width: 270px;
+  padding: 16px 19px;
+  border-radius: 15px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow-hover)
+}
+
+.hero-floating-card > svg {
+  flex-shrink: 0;
+  color: var(--petcare-coral);
+  font-size: 1.35rem
+}
+
+.hero-floating-card div {
+  display: flex;
+  flex-direction: column
+}
+
+.hero-floating-card strong {
+  color: var(--petcare-teal);
+  font-size: 0.85rem
+}
+
+.hero-floating-card span {
+  color: var(--petcare-muted);
+  font-size: 0.72rem
+}
+
+.home-benefits {
+  background: var(--petcare-ivory)
+}
+
+.benefit-card {
+  height: 100%;
+  padding: 30px 25px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 18px;
+  background: var(--petcare-white);
+  transition: 0.25s ease
+}
+
+.benefit-card:hover {
+  border-color: rgba(106, 156, 137, 0.45);
+  box-shadow: var(--petcare-shadow);
+  transform: translateY(-5px)
+}
+
+.benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal);
+  font-size: 1.2rem
+}
+
+.benefit-card h4 {
+  margin-bottom: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700
+}
+
+.benefit-card p {
+  margin-bottom: 0;
+  font-size: 0.9rem
+}
+
+.home-care-section {
+  padding: 100px 0;
+  background: var(--petcare-white)
+}
+
+.home-care-image {
+  position: relative;
+  padding-right: 25px
+}
+
+.home-care-image::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -18px;
+  width: 150px;
+  height: 150px;
+  border-radius: 25px;
+  background: var(--petcare-coral);
+  z-index: 0
+}
+
+.home-care-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 25px 25px 80px 25px
+}
+
+.home-care-section h2 {
+  max-width: 650px;
+  margin: 17px 0
+}
+
+.home-care-section > .container > .row > .col-lg-7 > p {
+  max-width: 620px
+}
+
+.care-points {
+  display: grid;
+  gap: 14px;
+  margin: 28px 0
+}
+
+.care-points div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--petcare-text);
+  font-weight: 600
+}
+
+.care-points svg {
+  color: var(--petcare-sage)
+}
+
+.home-care-tips {
+  background: var(--petcare-mint)
+}
+
+.care-tip-card {
+  position: relative;
+  height: 100%;
+  min-height: 245px;
+  padding: 32px;
+  border-radius: 20px;
+  background: var(--petcare-white);
+  overflow: hidden
+}
+
+.care-tip-number {
+  margin-bottom: 28px;
+  color: var(--petcare-coral);
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  line-height: 1
+}
+
+.care-tip-card h4 {
+  margin-bottom: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700
+}
+
+.care-tip-card p {
+  margin-bottom: 0;
+  font-size: 0.9rem
+}
+
+.home-cta {
+  padding: 75px 0;
+  background: var(--petcare-teal)
+}
+
+.home-cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 10px
+}
+
+.home-cta .petcare-badge {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--petcare-white)
+}
+
+.home-cta h2 {
+  margin: 15px 0 10px;
+  color: var(--petcare-white)
+}
+
+.home-cta p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72)
+}
+
+.home-cta .petcare-btn {
+  flex-shrink: 0;
+  background: var(--petcare-coral)
+}
+
+.home-cta .petcare-btn:hover {
+  background: var(--petcare-white);
+  color: var(--petcare-teal)
+}
+
+/* filters */
+.services-filter,
+.doctors-filter {
+  display: grid;
+  grid-template-columns: minmax(250px, 1.5fr) repeat(2, minmax(170px, 0.7fr));
+  gap: 12px;
+  margin-bottom: 45px;
+  padding: 14px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 16px;
+  background: var(--petcare-white);
+  box-shadow: 0 8px 25px rgba(22, 66, 60, 0.04)
+}
+
+.doctors-filter {
+  grid-template-columns: minmax(250px, 1.5fr) repeat(3, minmax(150px, 0.7fr))
+}
+
+.service-search,
+.doctor-search {
+  position: relative
+}
+
+.service-search svg,
+.doctor-search svg {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  color: var(--petcare-sage);
+  transform: translateY(-50%)
+}
+
+.service-search input,
+.doctor-search input,
+.services-filter select,
+.doctors-filter select {
+  width: 100%;
+  height: 50px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 10px;
+  outline: none;
+  background: var(--petcare-ivory);
+  color: var(--petcare-text);
+  font-size: 0.88rem;
+  transition: 0.2s ease
+}
+
+.service-search input,
+.doctor-search input {
+  padding: 0 16px 0 44px
+}
+
+.services-filter select,
+.doctors-filter select {
+  padding: 0 14px;
+  cursor: pointer
+}
+
+.service-search input:focus,
+.doctor-search input:focus,
+.services-filter select:focus,
+.doctors-filter select:focus {
+  border-color: var(--petcare-sage);
+  background: var(--petcare-white);
+  box-shadow: 0 0 0 3px rgba(106, 156, 137, 0.13)
+}
+
+/* cards */
+.service-card,
+.doctor-card,
+.pet-card {
+  height: 100%;
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(22, 66, 60, 0.04);
+  transition: 0.3s ease
+}
+
+.service-card:hover,
+.doctor-card:hover,
+.pet-card:hover {
+  box-shadow: var(--petcare-shadow-hover);
+  transform: translateY(-6px)
+}
+
+.service-card-image,
+.doctor-card-image,
+.pet-card-image {
+  position: relative;
+  overflow: hidden
+}
+
+.service-card-image {
+  height: 230px
+}
+
+.doctor-card-image {
+  height: 300px
+}
+
+.pet-card-image {
+  height: 250px
+}
+
+.service-card-image img,
+.doctor-card-image img,
+.pet-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease
+}
+
+.service-card:hover .service-card-image img,
+.doctor-card:hover .doctor-card-image img,
+.pet-card:hover .pet-card-image img {
+  transform: scale(1.04)
+}
+
+.service-favorite,
+.doctor-favorite {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--petcare-white);
+  color: var(--petcare-coral);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+  transition: 0.2s ease
+}
+
+.service-favorite:hover,
+.doctor-favorite:hover {
+  background: var(--petcare-coral);
+  color: var(--petcare-white);
+  transform: scale(1.05)
+}
+
+.service-card-content,
+.doctor-card-content,
+.pet-card-content {
+  display: flex;
+  flex-direction: column;
+  padding: 24px
+}
+
+.service-card-content h3,
+.doctor-card-content h3,
+.pet-card-content h3 {
+  margin: 10px 0 7px;
+  font-size: 1.45rem
+}
+
+.service-card-content p,
+.doctor-card-content p,
+.pet-card-content p {
+  margin-bottom: 18px;
+  font-size: 0.88rem
+}
+
+.service-category,
+.doctor-specialization {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal);
+  font-size: 0.72rem;
+  font-weight: 700
+}
+
+.service-card-info,
+.doctor-card-info,
+.pet-card-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px
+}
+
+.service-card-info span,
+.doctor-card-info span,
+.pet-card-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--petcare-muted);
+  font-size: 0.78rem
+}
+
+.service-card-info svg,
+.doctor-card-info svg {
+  color: var(--petcare-gold)
+}
+
+.service-card-bottom,
+.doctor-card-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 17px;
+  border-top: 1px solid var(--petcare-border)
+}
+
+.service-card-bottom div,
+.doctor-card-bottom div {
+  display: flex;
+  flex-direction: column
+}
+
+.service-card-bottom small,
+.doctor-card-bottom small {
+  color: var(--petcare-muted);
+  font-size: 0.7rem
+}
+
+.service-card-bottom strong,
+.doctor-card-bottom strong {
+  color: var(--petcare-teal);
+  font-size: 1.25rem
+}
+
+/* pet cards */
+.pet-card-content {
+  min-height: 225px
+}
+
+.pet-card-info {
+  margin-bottom: 20px
+}
+
+.pet-card-info span {
+  padding: 4px 8px;
+  border-radius: 7px;
+  background: var(--petcare-ivory);
+  font-size: 0.72rem
+}
+
+.pet-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto
+}
+
+.pet-card-actions .petcare-btn {
+  flex: 1
+}
+
+.pet-card-actions button,
+.favorite-card-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: 1px solid var(--petcare-border);
+  border-radius: 10px;
+  background: var(--petcare-white);
+  color: var(--petcare-muted);
+  transition: 0.2s ease
+}
+
+.pet-card-actions button:first-of-type:hover {
+  border-color: var(--petcare-sage);
+  background: var(--petcare-mint);
+  color: var(--petcare-teal)
+}
+
+.pet-card-actions button:last-of-type:hover,
+.favorite-card-actions button:hover {
+  border-color: rgba(232, 155, 123, 0.4);
+  background: #FCE8DF;
+  color: #B85D3D
+}
+
+/* details */
+.details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+  color: var(--petcare-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: 0.2s ease
+}
+
+.details-back:hover {
+  color: var(--petcare-teal)
+}
+
+.service-details,
+.doctor-details {
+  padding: 35px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 28px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow)
+}
+
+.service-details-image,
+.doctor-details-image {
+  overflow: hidden;
+  border-radius: 22px
+}
+
+.service-details-image {
+  height: 500px
+}
+
+.doctor-details-image {
+  height: 540px
+}
+
+.service-details-image img,
+.doctor-details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+.service-details h1,
+.doctor-details h1 {
+  margin: 16px 0 12px;
+  font-size: clamp(2.3rem, 4vw, 3.8rem)
+}
+
+.service-details-description,
+.doctor-details-description {
+  max-width: 650px;
+  margin-bottom: 28px;
+  font-size: 1rem
+}
+
+.doctor-details-qualification {
+  margin-bottom: 17px;
+  color: var(--petcare-sage);
+  font-weight: 700
+}
+
+.service-details-info,
+.doctor-details-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 28px
+}
+
+.doctor-details-info {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.service-details-info div,
+.doctor-details-info div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 11px;
+  background: var(--petcare-ivory);
+  color: var(--petcare-muted);
+  font-size: 0.82rem
+}
+
+.service-details-info svg,
+.doctor-details-info svg {
+  color: var(--petcare-sage)
+}
+
+.service-details-price,
+.doctor-details-price {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  margin-bottom: 25px
+}
+
+.service-details-price small,
+.doctor-details-price small {
+  color: var(--petcare-muted);
+  font-size: 0.76rem
+}
+
+.service-details-price strong,
+.doctor-details-price strong {
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem
+}
+
+.service-details-actions,
+.doctor-details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px
+}
+
+/* forms */
+.petcare-form-control,
+.form-control.petcare-form-control,
+.form-select.petcare-form-control {
+  min-height: 49px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 10px;
+  background: var(--petcare-white);
+  color: var(--petcare-text);
+  box-shadow: none;
+  font-size: 0.9rem
+}
+
+textarea.petcare-form-control {
+  min-height: auto
+}
+
+.petcare-form-control::placeholder {
+  color: #9AA7A1
+}
+
+.petcare-form-control:focus {
+  border-color: var(--petcare-sage);
+  background: var(--petcare-white);
+  box-shadow: 0 0 0 3px rgba(106, 156, 137, 0.13)
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--petcare-text);
+  font-size: 0.83rem;
+  font-weight: 700
+}
+
+label svg {
+  margin-right: 5px;
+  color: var(--petcare-sage)
+}
+
+.pet-form-card,
+.appointment-form-card,
+.admin-form-card {
+  margin-bottom: 40px;
+  padding: 30px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow)
+}
+
+.pet-form-header,
+.appointment-form-heading,
+.admin-form-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px
+}
+
+.pet-form-header h2,
+.appointment-form-heading h2,
+.admin-form-header h2 {
+  margin: 10px 0 0;
+  font-size: 1.7rem
+}
+
+.form-close-btn,
+.admin-form-header > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 50%;
+  background: var(--petcare-white);
+  color: var(--petcare-muted);
+  font-size: 1.2rem
+}
+
+.form-close-btn:hover,
+.admin-form-header > button:hover {
+  background: var(--petcare-ivory);
+  color: var(--petcare-teal)
+}
+
+.pet-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 28px;
+  padding-top: 25px;
+  border-top: 1px solid var(--petcare-border)
+}
+
+/* appointment booking */
+.appointment-form-card {
+  margin-bottom: 0
+}
+
+.appointment-form-heading p {
+  margin-bottom: 0
+}
+
+.appointment-warning {
+  padding: 13px 16px;
+  border: 1px solid #F1D69C;
+  border-radius: 10px;
+  background: #FFF4D8;
+  color: #84651E;
+  font-size: 0.84rem
+}
+
+.payment-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px
+}
+
+.payment-options label {
+  position: relative;
+  margin: 0
+}
+
+.payment-options input {
+  position: absolute;
+  opacity: 0
+}
+
+.payment-options label span {
+  display: block;
+  padding: 14px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 10px;
+  background: var(--petcare-white);
+  color: var(--petcare-text);
+  text-align: center;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: 0.2s ease
+}
+
+.payment-options input:checked + span {
+  border-color: var(--petcare-sage);
+  background: var(--petcare-mint);
+  color: var(--petcare-teal);
+  font-weight: 700
+}
+
+.appointment-submit {
+  width: 100%;
+  min-height: 52px
+}
+
+.appointment-summary {
+  position: sticky;
+  top: 105px;
+  padding: 30px;
+  border-radius: 22px;
+  background: var(--petcare-teal);
+  box-shadow: var(--petcare-shadow-hover)
+}
+
+.appointment-summary .petcare-badge {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--petcare-white)
+}
+
+.appointment-summary h2 {
+  margin: 14px 0 30px;
+  color: var(--petcare-white);
+  font-size: 2rem
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12)
+}
+
+.summary-item small {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em
+}
+
+.summary-item strong {
+  color: var(--petcare-white);
+  font-size: 0.94rem
+}
+
+.summary-item span {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.78rem
+}
+
+.summary-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 20px
+}
+
+.summary-total span {
+  color: rgba(255, 255, 255, 0.7)
+}
+
+.summary-total strong {
+  color: var(--petcare-coral);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem
+}
+
+/* favorites */
+.favorites-section {
+  margin-bottom: 70px
+}
+
+.favorites-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px
+}
+
+.favorites-heading h2 {
+  margin: 0 0 3px;
+  font-size: 2rem
+}
+
+.favorites-heading span {
+  color: var(--petcare-muted);
+  font-size: 0.8rem
+}
+
+.favorite-card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  transition: 0.3s ease
+}
+
+.favorite-card:hover {
+  box-shadow: var(--petcare-shadow);
+  transform: translateY(-5px)
+}
+
+.favorite-card > img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover
+}
+
+.favorite-card-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 235px;
+  padding: 22px
+}
+
+.favorite-card-content h3 {
+  margin: 10px 0 5px;
+  font-size: 1.35rem
+}
+
+.favorite-card-content p {
+  margin-bottom: 15px;
+  font-size: 0.83rem
+}
+
+.favorite-card-info {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+  color: var(--petcare-muted);
+  font-size: 0.78rem
+}
+
+.favorite-card-info svg {
+  color: var(--petcare-gold)
+}
+
+.favorite-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto
+}
+
+.favorite-card-actions .petcare-btn {
+  flex: 1
+}
+
+/* appointments */
+.appointments-header,
+.admin-header,
+.appointment-details-header,
+.pets-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px
+}
+
+.appointments-header h1,
+.admin-header h1,
+.appointment-details-header h1,
+.pets-header h1 {
+  margin: 14px 0 10px;
+  font-size: clamp(2.3rem, 4vw, 3.5rem)
+}
+
+.appointments-header p,
+.admin-header p,
+.appointment-details-header p,
+.pets-header p {
+  max-width: 650px;
+  margin: 0
+}
+
+.appointment-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 30px;
+  padding: 6px;
+  border-radius: 13px;
+  background: var(--petcare-mint)
+}
+
+.appointment-tabs button {
+  flex: 1;
+  min-height: 45px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--petcare-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: 0.2s ease
+}
+
+.appointment-tabs button span {
+  margin-left: 5px;
+  opacity: 0.65
+}
+
+.appointment-tabs button.active {
+  background: var(--petcare-white);
+  color: var(--petcare-teal);
+  box-shadow: 0 4px 14px rgba(22, 66, 60, 0.07)
+}
+
+.appointments-list {
+  display: grid;
+  gap: 14px
+}
+
+.appointment-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 22px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 17px;
+  background: var(--petcare-white);
+  transition: 0.25s ease
+}
+
+.appointment-card:hover {
+  box-shadow: var(--petcare-shadow)
+}
+
+.appointment-card-main {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  min-width: 0
+}
+
+.appointment-date {
+  display: flex;
+  flex-direction: column;
+  min-width: 105px;
+  padding-right: 22px;
+  border-right: 1px solid var(--petcare-border)
+}
+
+.appointment-date span {
+  color: var(--petcare-muted);
+  font-size: 0.78rem
+}
+
+.appointment-date strong {
+  color: var(--petcare-teal);
+  font-size: 1rem
+}
+
+.appointment-card-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px
+}
+
+.appointment-card-title h3 {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700
+}
+
+.appointment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 8px
+}
+
+.appointment-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--petcare-muted);
+  font-size: 0.75rem
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 700
+}
+
+.status-pending {
+  background: #FFF1CF;
+  color: #89671D
+}
+
+.status-confirmed {
+  background: var(--petcare-mint);
+  color: #2C6A50
+}
+
+.status-consultation {
+  background: #E4EAF8;
+  color: #40568B
+}
+
+.status-completed {
+  background: #DCEFE4;
+  color: #2D7250
+}
+
+.status-cancelled {
+  background: #FBE3DE;
+  color: #A44F43
+}
+
+/* appointment details */
+.appointment-details-header {
+  align-items: center
+}
+
+.appointment-details-header > .status-badge {
+  padding: 9px 15px;
+  font-size: 0.78rem
+}
+
+.appointment-record-card,
+.appointment-payment-card,
+.appointment-created {
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow)
+}
+
+.appointment-record-card {
+  padding: 30px
+}
+
+.appointment-record-card h2,
+.appointment-payment-card h2 {
+  margin: 0 0 28px;
+  font-size: 1.8rem
+}
+
+.record-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px
+}
+
+.record-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--petcare-ivory)
+}
+
+.record-item > svg {
+  color: var(--petcare-sage)
+}
+
+.record-item div {
+  display: flex;
+  flex-direction: column
+}
+
+.record-item small,
+.appointment-reason small,
+.payment-detail span,
+.appointment-created small {
+  color: var(--petcare-muted);
+  font-size: 0.7rem
+}
+
+.record-item strong {
+  color: var(--petcare-text);
+  font-size: 0.85rem
+}
+
+.appointment-reason {
+  margin-top: 20px;
+  padding-top: 22px;
+  border-top: 1px solid var(--petcare-border)
+}
+
+.appointment-reason p {
+  margin: 7px 0 0;
+  color: var(--petcare-text);
+  font-size: 0.9rem
+}
+
+.appointment-payment-card {
+  padding: 28px
+}
+
+.appointment-payment-card h2 {
+  margin-top: 12px;
+  font-size: 1.65rem
+}
+
+.payment-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--petcare-border)
+}
+
+.payment-detail strong {
+  color: var(--petcare-text);
+  font-size: 0.82rem;
+  text-align: right
+}
+
+.payment-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 18px 0 24px;
+  padding-top: 5px
+}
+
+.payment-total span {
+  color: var(--petcare-text);
+  font-weight: 700
+}
+
+.payment-total strong {
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem
+}
+
+.appointment-payment-card .petcare-btn {
+  width: 100%
+}
+
+.appointment-created {
+  margin-top: 15px;
+  padding: 18px 22px;
+  box-shadow: none
+}
+
+.appointment-created p {
+  margin: 3px 0 0;
+  color: var(--petcare-text);
+  font-size: 0.78rem
+}
+
+/* pet health profile */
+.pet-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  padding: 30px;
+  border-radius: 25px;
+  background: var(--petcare-mint)
+}
+
+.pet-profile-image {
+  width: 190px;
+  height: 190px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 25px
+}
+
+.pet-profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+.pet-profile-main h1 {
+  margin: 13px 0 4px;
+  font-size: clamp(2.4rem, 4vw, 3.5rem)
+}
+
+.pet-profile-main > p {
+  margin-bottom: 20px
+}
+
+.health-info-card {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow)
+}
+
+.health-info-card > h3 {
+  margin-bottom: 24px;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem
+}
+
+.health-info-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--petcare-border)
+}
+
+.health-info-item:last-child {
+  border-bottom: 0
+}
+
+.health-info-item > svg {
+  color: var(--petcare-sage)
+}
+
+.health-info-item div {
+  display: flex;
+  flex-direction: column
+}
+
+.health-info-item small {
+  color: var(--petcare-muted);
+  font-size: 0.7rem
+}
+
+.health-info-item strong {
+  color: var(--petcare-text);
+  font-size: 0.85rem
+}
+
+.health-card-heading {
+  margin-bottom: 25px
+}
+
+.health-card-heading h3 {
+  margin: 10px 0 0;
+  font-size: 1.6rem
+}
+
+.health-summary {
+  display: grid;
+  gap: 12px
+}
+
+.health-summary div {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--petcare-ivory)
+}
+
+.health-summary strong {
+  color: var(--petcare-teal);
+  font-size: 0.88rem
+}
+
+.health-summary span {
+  color: var(--petcare-muted);
+  font-size: 0.77rem
+}
+
+.health-appointments {
+  margin-top: 75px
+}
+
+.health-appointments > .section-title {
+  margin-bottom: 35px
+}
+
+.health-appointments > h3 {
+  margin-bottom: 20px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700
+}
+
+.health-appointment-card {
+  height: 100%;
+  padding: 22px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 17px;
+  background: var(--petcare-white)
+}
+
+.health-appointment-card h4 {
+  margin: 14px 0 5px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700
+}
+
+.health-appointment-card p {
+  margin-bottom: 15px;
+  font-size: 0.8rem
+}
+
+.health-appointment-card > div {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px
+}
+
+.health-appointment-card > div strong,
+.health-appointment-card > div span {
+  font-size: 0.78rem
+}
+
+.previous-title {
+  margin-top: 45px
+}
+
+/* admin */
+.admin-dashboard,
+.admin-manage-page {
+  background: var(--petcare-ivory)
+}
+
+.admin-header {
+  align-items: center
+}
+
+.admin-header > .petcare-btn {
+  flex-shrink: 0
+}
+
+.admin-stat-grid {
+  margin-bottom: 25px
+}
+
+.admin-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+  min-height: 125px;
+  padding: 22px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 17px;
+  background: var(--petcare-white);
+  box-shadow: 0 6px 20px rgba(22, 66, 60, 0.04)
+}
+
+.admin-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal)
+}
+
+.admin-stat-card > div:last-child {
+  display: flex;
+  flex-direction: column
+}
+
+.admin-stat-card span {
+  color: var(--petcare-muted);
+  font-size: 0.72rem
+}
+
+.admin-stat-card strong {
+  color: var(--petcare-teal);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem
+}
+
+.admin-card {
+  height: 100%;
+  padding: 27px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 20px;
+  background: var(--petcare-white);
+  box-shadow: var(--petcare-shadow)
+}
+
+.admin-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px
+}
+
+.admin-card-header h2 {
+  margin: 9px 0 0;
+  font-size: 1.55rem
+}
+
+.admin-card-header > span {
+  color: var(--petcare-muted);
+  font-size: 0.75rem
+}
+
+.admin-card-header > a {
+  color: var(--petcare-teal);
+  font-size: 0.78rem;
+  font-weight: 700
+}
+
+.recent-appointments {
+  display: grid;
+  gap: 10px
+}
+
+.recent-appointment {
+  display: grid;
+  grid-template-columns: 42px 1fr auto;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--petcare-border)
+}
+
+.recent-appointment:last-child {
+  border-bottom: 0
+}
+
+.recent-appointment-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal)
+}
+
+.recent-appointment-info h4 {
+  margin: 0 0 2px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700
+}
+
+.recent-appointment-info p {
+  margin: 0;
+  font-size: 0.72rem
+}
+
+.recent-appointment-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px
+}
+
+.recent-appointment-status small {
+  color: var(--petcare-muted);
+  font-size: 0.68rem
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: column
+}
+
+.quick-actions .admin-card-header {
+  margin-bottom: 15px
+}
+
+.quick-actions > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--petcare-border);
+  color: var(--petcare-text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: 0.2s ease
+}
+
+.quick-actions > a:last-child {
+  border-bottom: 0
+}
+
+.quick-actions > a:hover {
+  color: var(--petcare-teal);
+  padding-left: 5px
+}
+
+.quick-actions > a span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px
+}
+
+.quick-actions > a svg {
+  color: var(--petcare-sage)
+}
+
+.admin-manage-page .admin-card {
+  margin-top: 10px
+}
+
+.admin-form-card {
+  margin-bottom: 30px
+}
+
+.admin-form-card form .petcare-btn {
+  margin-top: 5px
+}
+
+.admin-doctor-list,
+.admin-service-list,
+.category-list,
+.appointment-admin-list {
+  display: grid;
+  gap: 10px
+}
+
+.admin-doctor-row,
+.admin-service-row,
+.category-row,
+.appointment-admin-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--petcare-border)
+}
+
+.admin-doctor-row:last-child,
+.admin-service-row:last-child,
+.category-row:last-child,
+.appointment-admin-row:last-child {
+  border-bottom: 0
+}
+
+.admin-doctor-row > img,
+.admin-service-row > img {
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  object-fit: cover
+}
+
+.admin-doctor-info,
+.admin-service-info {
+  min-width: 0;
+  flex: 1
+}
+
+.admin-doctor-info h3,
+.admin-service-info h3,
+.category-info h3,
+.appointment-admin-info h3 {
+  margin: 0 0 3px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700
+}
+
+.admin-doctor-info p,
+.admin-service-info p {
+  margin: 0 0 8px;
+  font-size: 0.74rem
+}
+
+.admin-doctor-info > div,
+.admin-service-info > div,
+.appointment-admin-info > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px
+}
+
+.admin-doctor-info > div span,
+.admin-service-info > div span,
+.appointment-admin-info > div span {
+  color: var(--petcare-muted);
+  font-size: 0.7rem
+}
+
+.admin-doctor-info > div svg,
+.admin-service-info > div svg {
+  color: var(--petcare-gold)
+}
+
+.admin-service-info > span {
+  display: inline-block;
+  margin-bottom: 3px;
+  color: var(--petcare-sage);
+  font-size: 0.68rem;
+  font-weight: 700
+}
+
+.admin-row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 7px
+}
+
+.admin-row-actions button,
+.admin-row-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 7px 11px;
+  border: 1px solid var(--petcare-border);
+  border-radius: 8px;
+  background: var(--petcare-white);
+  color: var(--petcare-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  transition: 0.2s ease
+}
+
+.admin-row-actions button:hover,
+.admin-row-actions a:hover {
+  border-color: var(--petcare-sage);
+  background: var(--petcare-mint);
+  color: var(--petcare-teal)
+}
+
+.admin-row-actions button:last-child:hover {
+  border-color: rgba(232, 155, 123, 0.45);
+  background: #FCE8DF;
+  color: #A44F43
+}
+
+/* categories */
+.category-form-card {
+  height: auto
+}
+
+.category-submit {
+  width: 100%;
+  margin-top: 20px !important
+}
+
+.category-row {
+  justify-content: space-between
+}
+
+.category-info {
+  display: flex;
+  align-items: center;
+  gap: 13px
+}
+
+.category-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: var(--petcare-mint);
+  color: var(--petcare-teal)
+}
+
+.category-info span {
+  color: var(--petcare-muted);
+  font-size: 0.68rem
+}
+
+/* admin appointments */
+.appointment-admin-row {
+  display: grid;
+  grid-template-columns: 110px minmax(180px, 1fr) 180px auto;
+  align-items: center
+}
+
+.appointment-admin-date {
+  display: flex;
+  flex-direction: column;
+  gap: 2px
+}
+
+.appointment-admin-date svg {
+  margin-bottom: 4px;
+  color: var(--petcare-sage)
+}
+
+.appointment-admin-date strong {
+  color: var(--petcare-teal);
+  font-size: 0.8rem
+}
+
+.appointment-admin-date span {
+  color: var(--petcare-muted);
+  font-size: 0.7rem
+}
+
+.appointment-admin-info p {
+  margin: 0 0 6px;
+  color: var(--petcare-muted);
+  font-size: 0.73rem
+}
+
+.appointment-admin-info > div {
+  gap: 10px
+}
+
+.appointment-admin-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px
+}
+
+.appointment-admin-status .form-select {
+  min-height: 38px;
+  border-color: var(--petcare-border);
+  border-radius: 8px;
+  font-size: 0.7rem;
+  box-shadow: none
+}
+
+.appointment-admin-status .form-select:focus {
+  border-color: var(--petcare-sage);
+  box-shadow: 0 0 0 3px rgba(106, 156, 137, 0.12)
+}
+
+/* footer */
+.petcare-footer {
+  padding: 75px 0 25px;
+  background: #102F2A;
+  color: var(--petcare-white)
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--petcare-white);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  font-weight: 700
+}
+
+.footer-logo svg {
+  color: var(--petcare-coral)
+}
+
+.footer-description {
+  max-width: 370px;
+  margin: 18px 0 22px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.82rem
+}
+
+.footer-socials {
+  display: flex;
+  gap: 8px
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  color: rgba(255, 255, 255, 0.7);
+  transition: 0.2s ease
+}
+
+.footer-socials a:hover {
+  border-color: var(--petcare-coral);
+  background: var(--petcare-coral);
+  color: var(--petcare-white)
+}
+
+.petcare-footer h5 {
+  margin-bottom: 18px;
+  color: var(--petcare-white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700
+}
+
+.footer-links {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.78rem;
+  transition: 0.2s ease
+}
+
+.footer-links a:hover {
+  color: var(--petcare-coral)
+}
+
+.footer-contact {
+  display: grid;
+  gap: 13px
+}
+
+.footer-contact div {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.78rem
+}
+
+.footer-contact svg {
+  margin-top: 4px;
+  flex-shrink: 0;
+  color: var(--petcare-coral)
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 55px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1)
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.72rem
+}
+
+.footer-bottom a {
+  color: var(--petcare-white);
+  font-size: 0.76rem;
+  font-weight: 700
+}
+
+.footer-bottom a:hover {
+  color: var(--petcare-coral)
+}
+
+/* loading and empty states */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 35px;
+  border: 1px dashed var(--petcare-border);
+  border-radius: 18px;
+  background: var(--petcare-white);
+  text-align: center
+}
+
+.empty-state svg {
+  margin-bottom: 15px;
+  color: var(--petcare-sage);
+  font-size: 2.2rem
+}
+
+.empty-state h3 {
+  margin-bottom: 7px;
+  font-size: 1.4rem
+}
+
+.empty-state p {
+  max-width: 430px;
+  margin: 0;
+  font-size: 0.82rem
+}
+
+/* bootstrap overrides */
+.form-control,
+.form-select {
+  box-shadow: none
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 3px rgba(106, 156, 137, 0.13)
+}
+
+.btn:focus,
+button:focus {
+  outline: none
+}
+
+.row {
+  --bs-gutter-x: 1.5rem
+}
+
+/* responsive */
+@media (max-width: 991px) {
+  .page-section {
+    padding: 70px 0
+  }
+
+  .petcare-header .navbar-collapse {
+    margin-top: 12px;
+    padding: 15px 0 5px;
+    border-top: 1px solid var(--petcare-border)
+  }
+
+  .petcare-header .navbar-nav {
+    gap: 0
+  }
+
+  .petcare-header .nav-link {
+    padding: 11px 4px !important
+  }
+
+  .petcare-header .nav-link::after {
+    display: none
+  }
+
+  .petcare-book-btn {
+    width: 100%;
+    margin-top: 12px
+  }
+
+  .home-hero {
+    min-height: auto;
+    padding: 65px 0
+  }
+
+  .home-hero-image {
+    margin-top: 45px
+  }
+
+  .home-hero-image img {
+    height: 470px
+  }
+
+  .hero-floating-card {
+    right: 15px
+  }
+
+  .home-care-section {
+    padding: 75px 0
+  }
+
+  .services-filter,
+  .doctors-filter {
+    grid-template-columns: 1fr 1fr
+  }
+
+  .service-search,
+  .doctor-search {
+    grid-column: 1 / -1
+  }
+
+  .service-details,
+  .doctor-details {
+    padding: 25px
+  }
+
+  .service-details-image,
+  .doctor-details-image {
+    height: 420px
+  }
+
+  .appointment-summary {
+    position: static
+  }
+
+  .admin-header,
+  .appointments-header,
+  .pets-header {
+    align-items: flex-start
+  }
+
+  .appointment-admin-row {
+    grid-template-columns: 90px 1fr auto
+  }
+
+  .appointment-admin-status {
+    grid-column: 2 / 3;
+    flex-direction: row;
+    align-items: center
+  }
+
+  .appointment-admin-row .admin-row-actions {
+    grid-column: 3 / 4;
+    grid-row: 1 / 3
+  }
+}
+
+@media (max-width: 767px) {
+  .page-section {
+    padding: 55px 0
+  }
+
+  .section-title {
+    margin-bottom: 35px
+  }
+
+  .section-title h1,
+  .section-title h2 {
+    margin-top: 11px
+  }
+
+  .home-hero {
+    padding: 50px 0
+  }
+
+  .home-hero h1 {
+    margin-top: 13px
+  }
+
+  .home-hero-buttons {
+    margin-bottom: 30px
+  }
+
+  .home-hero-info {
+    gap: 20px
+  }
+
+  .home-hero-image img {
+    height: 380px;
+    border-radius: 25px 25px 80px 25px
+  }
+
+  .hero-floating-card {
+    right: 10px;
+    bottom: 20px;
+    max-width: 240px;
+    padding: 13px
+  }
+
+  .home-care-image {
+    padding-right: 10px
+  }
+
+  .home-care-image img {
+    height: 360px
+  }
+
+  .home-care-image::after {
+    width: 100px;
+    height: 100px
+  }
+
+  .home-cta {
+    padding: 55px 0
+  }
+
+  .home-cta-content {
+    align-items: flex-start;
+    flex-direction: column
+  }
+
+  .services-filter,
+  .doctors-filter {
+    grid-template-columns: 1fr;
+    margin-bottom: 30px
+  }
+
+  .service-search,
+  .doctor-search {
+    grid-column: auto
+  }
+
+  .service-card-image,
+  .doctor-card-image {
+    height: 240px
+  }
+
+  .pet-card-image {
+    height: 230px
+  }
+
+  .service-details,
+  .doctor-details {
+    padding: 18px;
+    border-radius: 20px
+  }
+
+  .service-details-image,
+  .doctor-details-image {
+    height: 330px
+  }
+
+  .service-details-info,
+  .doctor-details-info {
+    grid-template-columns: 1fr
+  }
+
+  .service-details-actions,
+  .doctor-details-actions {
+    flex-direction: column
+  }
+
+  .service-details-actions .petcare-btn,
+  .service-details-actions .petcare-btn-outline,
+  .doctor-details-actions .petcare-btn,
+  .doctor-details-actions .petcare-btn-outline {
+    width: 100%
+  }
+
+  .pet-form-card,
+  .appointment-form-card,
+  .admin-form-card {
+    padding: 20px
+  }
+
+  .pet-form-header,
+  .appointment-form-heading,
+  .admin-form-header {
+    margin-bottom: 22px
+  }
+
+  .payment-options {
+    grid-template-columns: 1fr
+  }
+
+  .appointments-header,
+  .admin-header,
+  .appointment-details-header,
+  .pets-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 32px
+  }
+
+  .appointments-header > .petcare-btn,
+  .admin-header > .petcare-btn,
+  .pets-header > .petcare-btn {
+    width: 100%
+  }
+
+  .appointment-tabs {
+    overflow-x: auto
+  }
+
+  .appointment-tabs button {
+    min-width: 105px;
+    white-space: nowrap
+  }
+
+  .appointment-card {
+    align-items: flex-start;
+    flex-direction: column
+  }
+
+  .appointment-card-main {
+    width: 100%;
+    align-items: flex-start
+  }
+
+  .appointment-card > .petcare-btn-outline {
+    width: 100%
+  }
+
+  .appointment-date {
+    min-width: 85px;
+    padding-right: 15px
+  }
+
+  .appointment-meta {
+    gap: 8px 12px
+  }
+
+  .record-grid {
+    grid-template-columns: 1fr
+  }
+
+  .appointment-record-card,
+  .appointment-payment-card,
+  .health-info-card {
+    padding: 21px
+  }
+
+  .appointment-details-header > .status-badge {
+    align-self: flex-start
+  }
+
+  .pet-profile-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px
+  }
+
+  .pet-profile-image {
+    width: 150px;
+    height: 150px
+  }
+
+  .health-appointments {
+    margin-top: 55px
+  }
+
+  .admin-stat-card {
+    min-height: 105px
+  }
+
+  .admin-card {
+    padding: 21px
+  }
+
+  .recent-appointment {
+    grid-template-columns: 40px 1fr
+  }
+
+  .recent-appointment-status {
+    grid-column: 2 / 3;
+    align-items: flex-start
+  }
+
+  .admin-doctor-row,
+  .admin-service-row {
+    align-items: flex-start;
+    flex-wrap: wrap
+  }
+
+  .admin-doctor-row > img,
+  .admin-service-row > img {
+    width: 60px;
+    height: 60px
+  }
+
+  .admin-doctor-info,
+  .admin-service-info {
+    width: calc(100% - 80px)
+  }
+
+  .admin-row-actions {
+    width: 100%;
+    justify-content: flex-start;
+    padding-left: 78px
+  }
+
+  .category-row {
+    align-items: flex-start
+  }
+
+  .category-row .admin-row-actions {
+    width: auto;
+    padding-left: 0
+  }
+
+  .appointment-admin-row {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap
+  }
+
+  .appointment-admin-date {
+    width: 90px
+  }
+
+  .appointment-admin-info {
+    flex: 1;
+    min-width: 180px
+  }
+
+  .appointment-admin-status {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 105px
+  }
+
+  .appointment-admin-row .admin-row-actions {
+    width: auto;
+    padding-left: 0;
+    margin-left: auto
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 40px
+  }
+}
+
+@media (max-width: 575px) {
+  .page-section {
+    padding: 45px 0
+  }
+
+  .container {
+    padding-right: 18px;
+    padding-left: 18px
+  }
+
+  .petcare-header .navbar {
+    min-height: 68px
+  }
+
+  .petcare-logo {
+    font-size: 1.45rem
+  }
+
+  .petcare-btn,
+  .petcare-btn-outline,
+  .petcare-book-btn {
+    min-height: 44px;
+    padding: 10px 15px;
+    font-size: 0.82rem
+  }
+
+  .home-hero {
+    padding: 45px 0
+  }
+
+  .home-hero-info {
+    width: 100%;
+    justify-content: space-between
+  }
+
+  .home-hero-info strong {
+    font-size: 1.4rem
+  }
+
+  .home-hero-image img {
+    height: 330px
+  }
+
+  .hero-floating-card {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    max-width: none;
+    margin-top: -25px;
+    margin-right: 12px;
+    margin-left: 12px
+  }
+
+  .benefit-card,
+  .care-tip-card {
+    padding: 24px
+  }
+
+  .service-card-content,
+  .doctor-card-content,
+  .pet-card-content {
+    padding: 20px
+  }
+
+  .service-card-image,
+  .doctor-card-image {
+    height: 220px
+  }
+
+  .pet-card-image {
+    height: 210px
+  }
+
+  .pet-card-actions {
+    flex-wrap: wrap
+  }
+
+  .pet-card-actions .petcare-btn {
+    width: 100%;
+    flex-basis: 100%
+  }
+
+  .pet-card-actions button {
+    width: 45px
+  }
+
+  .service-details-image,
+  .doctor-details-image {
+    height: 280px
+  }
+
+  .pet-profile-image {
+    width: 125px;
+    height: 125px
+  }
+
+  .pet-profile-header {
+    gap: 18px
+  }
+
+  .appointment-card-main {
+    gap: 15px
+  }
+
+  .appointment-date {
+    min-width: 75px
+  }
+
+  .appointment-card-info {
+    min-width: 0
+  }
+
+  .appointment-card-title h3 {
+    font-size: 0.9rem
+  }
+
+  .appointment-admin-date {
+    width: 75px
+  }
+
+  .appointment-admin-info {
+    min-width: 0
+  }
+
+  .appointment-admin-status {
+    padding-left: 0;
+    flex-wrap: wrap
+  }
+
+  .appointment-admin-row .admin-row-actions {
+    width: 100%;
+    margin-left: 0
+  }
+
+  .admin-row-actions {
+    padding-left: 0
+  }
+
+  .category-row {
+    flex-direction: column
+  }
+
+  .category-row .admin-row-actions {
+    width: 100%
+  }
+
+  .footer-bottom {
+    gap: 10px
+  }
+}
